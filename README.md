@@ -28,4 +28,4 @@ A support engineer used to check four systems to investigate one ticket. I broug
 - **[PeopleMCP](https://github.com/OlegNickeshin/people-mcp)** · Semantic search for people, projects and agents based on what they choose to publish.
 - **[SearchDesk](https://github.com/OlegNickeshin/searchdesk)** · A Flask app for experimenting with product ranking rules and seeing why each item appears where it does.
 
-[More projects and writing](https://nikeshin.space/en/)
+[Expertise and project portfolio](https://nikeshin.space/en/expertise/) · [All writing](https://nikeshin.space/en/)
